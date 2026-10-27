@@ -15,7 +15,7 @@ Through my work with Clemson Baseball Analytics and Trackman, I have gained expe
 ### [Baseball Scouting Reports](https://github.com/cwdukes4/baseball-scouting-reports)
 Baseball scouting and performance analysis, including hitter and pitcher evaluation, cross-season comparisons, and player resemblances.
 
-### [Baseball Player Comparison Using kNN](https://github.com/cwdukes4/baseball-player-comparison-knn)
+### [Transfer Portal Projection Model Using kNN](https://github.com/cwdukes4/baseball-player-comparison-knn)
 Developed a k-nearest neighbors (kNN) model in Python to identify comparable baseball hitters using offensive performance metrics.
 
 ### Contact
