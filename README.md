@@ -12,7 +12,7 @@ Through my work with Clemson Baseball Analytics and Trackman, I have gained expe
 
 ### Featured Projects
 
-### [Leverage Index & Pitcher KPI Analysis](https://github.com/cwdukes4/leverage-index-pitcher-kpis)
+### [Leverage Index & Pitcher KPI Analysis](https://github.com/cwdukes4/leverage-index-pitcher-kpis-analysis)
 Built a win-expectancy-based Leverage Index from three seasons of Power 5 game data, then used it to compare pitcher performance across low-, medium-, and high-leverage situations. Includes a rule-based baseline analysis and a full model with run value and wOBA allowed.
 
 ### [Baseball Scouting Reports](https://github.com/cwdukes4/baseball-scouting-reports)
