@@ -6,11 +6,14 @@ I am a Financial Management student in Clemson University's Honors College with 
 Through my work with Clemson Baseball Analytics and Trackman, I have gained experience working with baseball data, evaluating pitcher performance, developing scouting reports, and using data to support baseball decision-making. I am particularly interested in the intersection of baseball analytics, player development, and front-office operations.
 
 ### Technical Skills
-- Programming: Python, SQL
-- Tools: pandas, Jupyter Notebook, VS Code, matplotlib, Trackman Data
-- Focus Areas: Pitching Analytics, Scouting, Player Development, Machine Learning
+- Programming: Python, SQL (SQL Server)
+- Tools: pandas, NumPy, Jupyter Notebook, VS Code, matplotlib, seaborn, Trackman Data
+- Focus Areas: Pitching Analytics, Win Probability Modeling, Scouting, Player Development, Machine Learning
 
 ### Featured Projects
+
+### [Leverage Index & Pitcher KPI Analysis](https://github.com/cwdukes4/leverage-index-pitcher-kpis)
+Built a win-expectancy-based Leverage Index from three seasons of Power 5 game data, then used it to compare pitcher performance across low-, medium-, and high-leverage situations. Includes a rule-based baseline analysis and a full model with run value and wOBA allowed.
 
 ### [Baseball Scouting Reports](https://github.com/cwdukes4/baseball-scouting-reports)
 Baseball scouting and performance analysis, including hitter and pitcher evaluation, cross-season comparisons, and player resemblances.
@@ -21,4 +24,3 @@ Developed a k-nearest neighbors (kNN) model in Python to identify comparable bas
 ### Contact
 - Email: cwdukes4@gmail.com
 - LinkedIn: [Coleman Dukes](https://www.linkedin.com/in/coleman-dukes/)
-
